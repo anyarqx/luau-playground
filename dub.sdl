@@ -1,0 +1,8 @@
+name "playground"
+dependency "raylib-d" version="~>5.5.0"
+dependency "meykolau" path="deps/Meykolau"
+dependency "fluid" path="deps/Fluid"
+targetType "executable"
+lflags "-framework" "IOKit" "-framework" "Cocoa" "-framework" "OpenGL" platform="osx"
+libs "raylib"
+libs "GL" "X11" platform="linux"
